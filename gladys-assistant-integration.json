@@ -101,973 +101,1459 @@
         {
           "value": "AE",
           "label": {
-            "en": "United Arab Emirates (AE)"
+            "en": "United Arab Emirates (AE)",
+            "fr": "Émirats arabes unis (AE)",
+            "de": "Vereinigte Arabische Emirate (AE)",
+            "es": "Emiratos Árabes Unidos (AE)"
           }
         },
         {
           "value": "AF",
           "label": {
-            "en": "Afghanistan (AF)"
+            "en": "Afghanistan (AF)",
+            "fr": "Afghanistan (AF)",
+            "de": "Afghanistan (AF)",
+            "es": "Afganistán (AF)"
           }
         },
         {
           "value": "AG",
           "label": {
-            "en": "Antigua and Barbuda (AG)"
+            "en": "Antigua and Barbuda (AG)",
+            "fr": "Antigua-et-Barbuda (AG)",
+            "de": "Antigua und Barbuda (AG)",
+            "es": "Antigua y Barbuda (AG)"
           }
         },
         {
           "value": "AL",
           "label": {
-            "en": "Albania (AL)"
+            "en": "Albania (AL)",
+            "fr": "Albanie (AL)",
+            "de": "Albanien (AL)",
+            "es": "Albania (AL)"
           }
         },
         {
           "value": "AM",
           "label": {
-            "en": "Armenia (AM)"
+            "en": "Armenia (AM)",
+            "fr": "Arménie (AM)",
+            "de": "Armenien (AM)",
+            "es": "Armenia (AM)"
           }
         },
         {
           "value": "AO",
           "label": {
-            "en": "Angola (AO)"
+            "en": "Angola (AO)",
+            "fr": "Angola (AO)",
+            "de": "Angola (AO)",
+            "es": "Angola (AO)"
           }
         },
         {
           "value": "AR",
           "label": {
-            "en": "Argentina (AR)"
+            "en": "Argentina (AR)",
+            "fr": "Argentine (AR)",
+            "de": "Argentinien (AR)",
+            "es": "Argentina (AR)"
           }
         },
         {
           "value": "AT",
           "label": {
-            "en": "Austria (AT)"
+            "en": "Austria (AT)",
+            "fr": "Autriche (AT)",
+            "de": "Österreich (AT)",
+            "es": "Austria (AT)"
           }
         },
         {
           "value": "AU",
           "label": {
-            "en": "Australia (AU)"
+            "en": "Australia (AU)",
+            "fr": "Australie (AU)",
+            "de": "Australien (AU)",
+            "es": "Australia (AU)"
           }
         },
         {
           "value": "AW",
           "label": {
-            "en": "Aruba (AW)"
+            "en": "Aruba (AW)",
+            "fr": "Aruba (AW)",
+            "de": "Aruba (AW)",
+            "es": "Aruba (AW)"
           }
         },
         {
           "value": "AZ",
           "label": {
-            "en": "Azerbaijan (AZ)"
+            "en": "Azerbaijan (AZ)",
+            "fr": "Azerbaïdjan (AZ)",
+            "de": "Aserbaidschan (AZ)",
+            "es": "Azerbaiyán (AZ)"
           }
         },
         {
           "value": "BA",
           "label": {
-            "en": "Bosnia and Herzegovina (BA)"
+            "en": "Bosnia and Herzegovina (BA)",
+            "fr": "Bosnie-Herzégovine (BA)",
+            "de": "Bosnien und Herzegowina (BA)",
+            "es": "Bosnia y Herzegovina (BA)"
           }
         },
         {
           "value": "BB",
           "label": {
-            "en": "Barbados (BB)"
+            "en": "Barbados (BB)",
+            "fr": "Barbade (BB)",
+            "de": "Barbados (BB)",
+            "es": "Barbados (BB)"
           }
         },
         {
           "value": "BD",
           "label": {
-            "en": "Bangladesh (BD)"
+            "en": "Bangladesh (BD)",
+            "fr": "Bangladesh (BD)",
+            "de": "Bangladesch (BD)",
+            "es": "Bangladés (BD)"
           }
         },
         {
           "value": "BE",
           "label": {
-            "en": "Belgium (BE)"
+            "en": "Belgium (BE)",
+            "fr": "Belgique (BE)",
+            "de": "Belgien (BE)",
+            "es": "Bélgica (BE)"
           }
         },
         {
           "value": "BF",
           "label": {
-            "en": "Burkina Faso (BF)"
+            "en": "Burkina Faso (BF)",
+            "fr": "Burkina Faso (BF)",
+            "de": "Burkina Faso (BF)",
+            "es": "Burkina Faso (BF)"
           }
         },
         {
           "value": "BG",
           "label": {
-            "en": "Bulgaria (BG)"
+            "en": "Bulgaria (BG)",
+            "fr": "Bulgarie (BG)",
+            "de": "Bulgarien (BG)",
+            "es": "Bulgaria (BG)"
           }
         },
         {
           "value": "BH",
           "label": {
-            "en": "Bahrain (BH)"
+            "en": "Bahrain (BH)",
+            "fr": "Bahreïn (BH)",
+            "de": "Bahrain (BH)",
+            "es": "Baréin (BH)"
           }
         },
         {
           "value": "BJ",
           "label": {
-            "en": "Benin (BJ)"
+            "en": "Benin (BJ)",
+            "fr": "Bénin (BJ)",
+            "de": "Benin (BJ)",
+            "es": "Benín (BJ)"
           }
         },
         {
           "value": "BO",
           "label": {
-            "en": "Bolivia (BO)"
+            "en": "Bolivia (BO)",
+            "fr": "Bolivie (BO)",
+            "de": "Bolivien (BO)",
+            "es": "Bolivia (BO)"
           }
         },
         {
           "value": "BR",
           "label": {
-            "en": "Brazil (BR)"
+            "en": "Brazil (BR)",
+            "fr": "Brésil (BR)",
+            "de": "Brasilien (BR)",
+            "es": "Brasil (BR)"
           }
         },
         {
           "value": "BS",
           "label": {
-            "en": "Bahamas (BS)"
+            "en": "Bahamas (BS)",
+            "fr": "Bahamas (BS)",
+            "de": "Bahamas (BS)",
+            "es": "Bahamas (BS)"
           }
         },
         {
           "value": "BY",
           "label": {
-            "en": "Belarus (BY)"
+            "en": "Belarus (BY)",
+            "fr": "Biélorussie (BY)",
+            "de": "Belarus (BY)",
+            "es": "Bielorrusia (BY)"
           }
         },
         {
           "value": "BZ",
           "label": {
-            "en": "Belize (BZ)"
+            "en": "Belize (BZ)",
+            "fr": "Belize (BZ)",
+            "de": "Belize (BZ)",
+            "es": "Belice (BZ)"
           }
         },
         {
           "value": "CA",
           "label": {
-            "en": "Canada (CA)"
+            "en": "Canada (CA)",
+            "fr": "Canada (CA)",
+            "de": "Kanada (CA)",
+            "es": "Canadá (CA)"
           }
         },
         {
           "value": "CD",
           "label": {
-            "en": "Democratic Republic of the Congo (CD)"
+            "en": "Democratic Republic of the Congo (CD)",
+            "fr": "Congo-Kinshasa (CD)",
+            "de": "Kongo-Kinshasa (CD)",
+            "es": "República Democrática del Congo (CD)"
           }
         },
         {
           "value": "CF",
           "label": {
-            "en": "Central African Republic (CF)"
+            "en": "Central African Republic (CF)",
+            "fr": "République centrafricaine (CF)",
+            "de": "Zentralafrikanische Republik (CF)",
+            "es": "República Centroafricana (CF)"
           }
         },
         {
           "value": "CG",
           "label": {
-            "en": "Republic of the Congo (CG)"
+            "en": "Republic of the Congo (CG)",
+            "fr": "Congo-Brazzaville (CG)",
+            "de": "Kongo-Brazzaville (CG)",
+            "es": "República del Congo (CG)"
           }
         },
         {
           "value": "CH",
           "label": {
-            "en": "Switzerland (CH)"
+            "en": "Switzerland (CH)",
+            "fr": "Suisse (CH)",
+            "de": "Schweiz (CH)",
+            "es": "Suiza (CH)"
           }
         },
         {
           "value": "CI",
           "label": {
-            "en": "Republic of Ivory Coast (CI)"
+            "en": "Republic of Ivory Coast (CI)",
+            "fr": "Côte d’Ivoire (CI)",
+            "de": "Côte d’Ivoire (CI)",
+            "es": "Côte d’Ivoire (CI)"
           }
         },
         {
           "value": "CL",
           "label": {
-            "en": "Chile (CL)"
+            "en": "Chile (CL)",
+            "fr": "Chili (CL)",
+            "de": "Chile (CL)",
+            "es": "Chile (CL)"
           }
         },
         {
           "value": "CM",
           "label": {
-            "en": "Cameroon (CM)"
+            "en": "Cameroon (CM)",
+            "fr": "Cameroun (CM)",
+            "de": "Kamerun (CM)",
+            "es": "Camerún (CM)"
           }
         },
         {
           "value": "CN",
           "label": {
-            "en": "China (CN)"
+            "en": "China (CN)",
+            "fr": "Chine (CN)",
+            "de": "China (CN)",
+            "es": "China (CN)"
           }
         },
         {
           "value": "CO",
           "label": {
-            "en": "Colombia (CO)"
+            "en": "Colombia (CO)",
+            "fr": "Colombie (CO)",
+            "de": "Kolumbien (CO)",
+            "es": "Colombia (CO)"
           }
         },
         {
           "value": "CR",
           "label": {
-            "en": "Costa Rica (CR)"
+            "en": "Costa Rica (CR)",
+            "fr": "Costa Rica (CR)",
+            "de": "Costa Rica (CR)",
+            "es": "Costa Rica (CR)"
           }
         },
         {
           "value": "CU",
           "label": {
-            "en": "Cuba (CU)"
+            "en": "Cuba (CU)",
+            "fr": "Cuba (CU)",
+            "de": "Kuba (CU)",
+            "es": "Cuba (CU)"
           }
         },
         {
           "value": "CV",
           "label": {
-            "en": "Cape Verde (CV)"
+            "en": "Cape Verde (CV)",
+            "fr": "Cap-Vert (CV)",
+            "de": "Cabo Verde (CV)",
+            "es": "Cabo Verde (CV)"
           }
         },
         {
           "value": "CY",
           "label": {
-            "en": "Cyprus (CY)"
+            "en": "Cyprus (CY)",
+            "fr": "Chypre (CY)",
+            "de": "Zypern (CY)",
+            "es": "Chipre (CY)"
           }
         },
         {
           "value": "CZ",
           "label": {
-            "en": "Czech Republic (CZ)"
+            "en": "Czech Republic (CZ)",
+            "fr": "Tchéquie (CZ)",
+            "de": "Tschechien (CZ)",
+            "es": "Chequia (CZ)"
           }
         },
         {
           "value": "DE",
           "label": {
-            "en": "Germany (DE)"
+            "en": "Germany (DE)",
+            "fr": "Allemagne (DE)",
+            "de": "Deutschland (DE)",
+            "es": "Alemania (DE)"
           }
         },
         {
           "value": "DJ",
           "label": {
-            "en": "Djibouti (DJ)"
+            "en": "Djibouti (DJ)",
+            "fr": "Djibouti (DJ)",
+            "de": "Dschibuti (DJ)",
+            "es": "Yibuti (DJ)"
           }
         },
         {
           "value": "DK",
           "label": {
-            "en": "Denmark (DK)"
+            "en": "Denmark (DK)",
+            "fr": "Danemark (DK)",
+            "de": "Dänemark (DK)",
+            "es": "Dinamarca (DK)"
           }
         },
         {
           "value": "DM",
           "label": {
-            "en": "Dominica (DM)"
+            "en": "Dominica (DM)",
+            "fr": "Dominique (DM)",
+            "de": "Dominica (DM)",
+            "es": "Dominica (DM)"
           }
         },
         {
           "value": "DO",
           "label": {
-            "en": "Dominican Republic (DO)"
+            "en": "Dominican Republic (DO)",
+            "fr": "République dominicaine (DO)",
+            "de": "Dominikanische Republik (DO)",
+            "es": "República Dominicana (DO)"
           }
         },
         {
           "value": "DZ",
           "label": {
-            "en": "Algeria (DZ)"
+            "en": "Algeria (DZ)",
+            "fr": "Algérie (DZ)",
+            "de": "Algerien (DZ)",
+            "es": "Argelia (DZ)"
           }
         },
         {
           "value": "EC",
           "label": {
-            "en": "Ecuador (EC)"
+            "en": "Ecuador (EC)",
+            "fr": "Équateur (EC)",
+            "de": "Ecuador (EC)",
+            "es": "Ecuador (EC)"
           }
         },
         {
           "value": "EE",
           "label": {
-            "en": "Estonia (EE)"
+            "en": "Estonia (EE)",
+            "fr": "Estonie (EE)",
+            "de": "Estland (EE)",
+            "es": "Estonia (EE)"
           }
         },
         {
           "value": "EG",
           "label": {
-            "en": "Egypt (EG)"
+            "en": "Egypt (EG)",
+            "fr": "Égypte (EG)",
+            "de": "Ägypten (EG)",
+            "es": "Egipto (EG)"
           }
         },
         {
           "value": "ES",
           "label": {
-            "en": "Spain (ES)"
+            "en": "Spain (ES)",
+            "fr": "Espagne (ES)",
+            "de": "Spanien (ES)",
+            "es": "España (ES)"
           }
         },
         {
           "value": "ET",
           "label": {
-            "en": "Ethiopia (ET)"
+            "en": "Ethiopia (ET)",
+            "fr": "Éthiopie (ET)",
+            "de": "Äthiopien (ET)",
+            "es": "Etiopía (ET)"
           }
         },
         {
           "value": "FI",
           "label": {
-            "en": "Finland (FI)"
+            "en": "Finland (FI)",
+            "fr": "Finlande (FI)",
+            "de": "Finnland (FI)",
+            "es": "Finlandia (FI)"
           }
         },
         {
           "value": "FR",
           "label": {
-            "en": "France (FR)"
+            "en": "France (FR)",
+            "fr": "France (FR)",
+            "de": "Frankreich (FR)",
+            "es": "Francia (FR)"
           }
         },
         {
           "value": "GA",
           "label": {
-            "en": "Gabon (GA)"
+            "en": "Gabon (GA)",
+            "fr": "Gabon (GA)",
+            "de": "Gabun (GA)",
+            "es": "Gabón (GA)"
           }
         },
         {
           "value": "GB",
           "label": {
-            "en": "United Kingdom (GB)"
+            "en": "United Kingdom (GB)",
+            "fr": "Royaume-Uni (GB)",
+            "de": "Vereinigtes Königreich (GB)",
+            "es": "Reino Unido (GB)"
           }
         },
         {
           "value": "GD",
           "label": {
-            "en": "Grenada (GD)"
+            "en": "Grenada (GD)",
+            "fr": "Grenade (GD)",
+            "de": "Grenada (GD)",
+            "es": "Granada (GD)"
           }
         },
         {
           "value": "GE",
           "label": {
-            "en": "Georgia (GE)"
+            "en": "Georgia (GE)",
+            "fr": "Géorgie (GE)",
+            "de": "Georgien (GE)",
+            "es": "Georgia (GE)"
           }
         },
         {
           "value": "GH",
           "label": {
-            "en": "Gana (GH)"
+            "en": "Gana (GH)",
+            "fr": "Ghana (GH)",
+            "de": "Ghana (GH)",
+            "es": "Ghana (GH)"
           }
         },
         {
           "value": "GM",
           "label": {
-            "en": "Gambia (GM)"
+            "en": "Gambia (GM)",
+            "fr": "Gambie (GM)",
+            "de": "Gambia (GM)",
+            "es": "Gambia (GM)"
           }
         },
         {
           "value": "GN",
           "label": {
-            "en": "Guinea (GN)"
+            "en": "Guinea (GN)",
+            "fr": "Guinée (GN)",
+            "de": "Guinea (GN)",
+            "es": "Guinea (GN)"
           }
         },
         {
           "value": "GQ",
           "label": {
-            "en": "Equatorial Guinea (GQ)"
+            "en": "Equatorial Guinea (GQ)",
+            "fr": "Guinée équatoriale (GQ)",
+            "de": "Äquatorialguinea (GQ)",
+            "es": "Guinea Ecuatorial (GQ)"
           }
         },
         {
           "value": "GR",
           "label": {
-            "en": "Greece (GR)"
+            "en": "Greece (GR)",
+            "fr": "Grèce (GR)",
+            "de": "Griechenland (GR)",
+            "es": "Grecia (GR)"
           }
         },
         {
           "value": "GT",
           "label": {
-            "en": "Guatemala (GT)"
+            "en": "Guatemala (GT)",
+            "fr": "Guatemala (GT)",
+            "de": "Guatemala (GT)",
+            "es": "Guatemala (GT)"
           }
         },
         {
           "value": "GY",
           "label": {
-            "en": "Guyana (GY)"
+            "en": "Guyana (GY)",
+            "fr": "Guyana (GY)",
+            "de": "Guyana (GY)",
+            "es": "Guyana (GY)"
           }
         },
         {
           "value": "HK",
           "label": {
-            "en": "Hong Kong (HK)"
+            "en": "Hong Kong (HK)",
+            "fr": "Hong Kong (HK)",
+            "de": "Hongkong (HK)",
+            "es": "Hong Kong (HK)"
           }
         },
         {
           "value": "HN",
           "label": {
-            "en": "Honduras (HN)"
+            "en": "Honduras (HN)",
+            "fr": "Honduras (HN)",
+            "de": "Honduras (HN)",
+            "es": "Honduras (HN)"
           }
         },
         {
           "value": "HR",
           "label": {
-            "en": "Croatia (HR)"
+            "en": "Croatia (HR)",
+            "fr": "Croatie (HR)",
+            "de": "Kroatien (HR)",
+            "es": "Croacia (HR)"
           }
         },
         {
           "value": "HT",
           "label": {
-            "en": "Haiti (HT)"
+            "en": "Haiti (HT)",
+            "fr": "Haïti (HT)",
+            "de": "Haiti (HT)",
+            "es": "Haití (HT)"
           }
         },
         {
           "value": "HU",
           "label": {
-            "en": "Hungary (HU)"
+            "en": "Hungary (HU)",
+            "fr": "Hongrie (HU)",
+            "de": "Ungarn (HU)",
+            "es": "Hungría (HU)"
           }
         },
         {
           "value": "ID",
           "label": {
-            "en": "Indonesia (ID)"
+            "en": "Indonesia (ID)",
+            "fr": "Indonésie (ID)",
+            "de": "Indonesien (ID)",
+            "es": "Indonesia (ID)"
           }
         },
         {
           "value": "IE",
           "label": {
-            "en": "Ireland (IE)"
+            "en": "Ireland (IE)",
+            "fr": "Irlande (IE)",
+            "de": "Irland (IE)",
+            "es": "Irlanda (IE)"
           }
         },
         {
           "value": "IL",
           "label": {
-            "en": "Israel (IL)"
+            "en": "Israel (IL)",
+            "fr": "Israël (IL)",
+            "de": "Israel (IL)",
+            "es": "Israel (IL)"
           }
         },
         {
           "value": "IN",
           "label": {
-            "en": "India (IN)"
+            "en": "India (IN)",
+            "fr": "Inde (IN)",
+            "de": "Indien (IN)",
+            "es": "India (IN)"
           }
         },
         {
           "value": "IQ",
           "label": {
-            "en": "Iraq (IQ)"
+            "en": "Iraq (IQ)",
+            "fr": "Irak (IQ)",
+            "de": "Irak (IQ)",
+            "es": "Irak (IQ)"
           }
         },
         {
           "value": "IR",
           "label": {
-            "en": "Iran (IR)"
+            "en": "Iran (IR)",
+            "fr": "Iran (IR)",
+            "de": "Iran (IR)",
+            "es": "Irán (IR)"
           }
         },
         {
           "value": "IS",
           "label": {
-            "en": "Iceland (IS)"
+            "en": "Iceland (IS)",
+            "fr": "Islande (IS)",
+            "de": "Island (IS)",
+            "es": "Islandia (IS)"
           }
         },
         {
           "value": "IT",
           "label": {
-            "en": "Italy (IT)"
+            "en": "Italy (IT)",
+            "fr": "Italie (IT)",
+            "de": "Italien (IT)",
+            "es": "Italia (IT)"
           }
         },
         {
           "value": "JM",
           "label": {
-            "en": "Jamaica (JM)"
+            "en": "Jamaica (JM)",
+            "fr": "Jamaïque (JM)",
+            "de": "Jamaika (JM)",
+            "es": "Jamaica (JM)"
           }
         },
         {
           "value": "JO",
           "label": {
-            "en": "Jordan (JO)"
+            "en": "Jordan (JO)",
+            "fr": "Jordanie (JO)",
+            "de": "Jordanien (JO)",
+            "es": "Jordania (JO)"
           }
         },
         {
           "value": "JP",
           "label": {
-            "en": "Japan (JP)"
+            "en": "Japan (JP)",
+            "fr": "Japon (JP)",
+            "de": "Japan (JP)",
+            "es": "Japón (JP)"
           }
         },
         {
           "value": "KE",
           "label": {
-            "en": "Kenya (KE)"
+            "en": "Kenya (KE)",
+            "fr": "Kenya (KE)",
+            "de": "Kenia (KE)",
+            "es": "Kenia (KE)"
           }
         },
         {
           "value": "KG",
           "label": {
-            "en": "Kyrgyzstan (KG)"
+            "en": "Kyrgyzstan (KG)",
+            "fr": "Kirghizstan (KG)",
+            "de": "Kirgisistan (KG)",
+            "es": "Kirguistán (KG)"
           }
         },
         {
           "value": "KH",
           "label": {
-            "en": "Cambodia (KH)"
+            "en": "Cambodia (KH)",
+            "fr": "Cambodge (KH)",
+            "de": "Kambodscha (KH)",
+            "es": "Camboya (KH)"
           }
         },
         {
           "value": "KN",
           "label": {
-            "en": "Saint Kitts and Nevis (KN)"
+            "en": "Saint Kitts and Nevis (KN)",
+            "fr": "Saint-Christophe-et-Niévès (KN)",
+            "de": "St. Kitts und Nevis (KN)",
+            "es": "San Cristóbal y Nieves (KN)"
           }
         },
         {
           "value": "KR",
           "label": {
-            "en": "Korea (KR)"
+            "en": "Korea (KR)",
+            "fr": "Corée du Sud (KR)",
+            "de": "Südkorea (KR)",
+            "es": "Corea del Sur (KR)"
           }
         },
         {
           "value": "KW",
           "label": {
-            "en": "Kuwait (KW)"
+            "en": "Kuwait (KW)",
+            "fr": "Koweït (KW)",
+            "de": "Kuwait (KW)",
+            "es": "Kuwait (KW)"
           }
         },
         {
           "value": "KZ",
           "label": {
-            "en": "Kazakhstan (KZ)"
+            "en": "Kazakhstan (KZ)",
+            "fr": "Kazakhstan (KZ)",
+            "de": "Kasachstan (KZ)",
+            "es": "Kazajistán (KZ)"
           }
         },
         {
           "value": "LA",
           "label": {
-            "en": "Laos (LA)"
+            "en": "Laos (LA)",
+            "fr": "Laos (LA)",
+            "de": "Laos (LA)",
+            "es": "Laos (LA)"
           }
         },
         {
           "value": "LB",
           "label": {
-            "en": "Lebanon (LB)"
+            "en": "Lebanon (LB)",
+            "fr": "Liban (LB)",
+            "de": "Libanon (LB)",
+            "es": "Líbano (LB)"
           }
         },
         {
           "value": "LC",
           "label": {
-            "en": "Saint Lucia (LC)"
+            "en": "Saint Lucia (LC)",
+            "fr": "Sainte-Lucie (LC)",
+            "de": "St. Lucia (LC)",
+            "es": "Santa Lucía (LC)"
           }
         },
         {
           "value": "LK",
           "label": {
-            "en": "Sri Lanka (LK)"
+            "en": "Sri Lanka (LK)",
+            "fr": "Sri Lanka (LK)",
+            "de": "Sri Lanka (LK)",
+            "es": "Sri Lanka (LK)"
           }
         },
         {
           "value": "LR",
           "label": {
-            "en": "Liberia (LR)"
+            "en": "Liberia (LR)",
+            "fr": "Liberia (LR)",
+            "de": "Liberia (LR)",
+            "es": "Liberia (LR)"
           }
         },
         {
           "value": "LT",
           "label": {
-            "en": "Lithuania (LT)"
+            "en": "Lithuania (LT)",
+            "fr": "Lituanie (LT)",
+            "de": "Litauen (LT)",
+            "es": "Lituania (LT)"
           }
         },
         {
           "value": "LU",
           "label": {
-            "en": "Luxembourg (LU)"
+            "en": "Luxembourg (LU)",
+            "fr": "Luxembourg (LU)",
+            "de": "Luxemburg (LU)",
+            "es": "Luxemburgo (LU)"
           }
         },
         {
           "value": "LV",
           "label": {
-            "en": "Latvia (LV)"
+            "en": "Latvia (LV)",
+            "fr": "Lettonie (LV)",
+            "de": "Lettland (LV)",
+            "es": "Letonia (LV)"
           }
         },
         {
           "value": "LY",
           "label": {
-            "en": "Libyan Arab Jamahiriya (LY)"
+            "en": "Libyan Arab Jamahiriya (LY)",
+            "fr": "Libye (LY)",
+            "de": "Libyen (LY)",
+            "es": "Libia (LY)"
           }
         },
         {
           "value": "MA",
           "label": {
-            "en": "Morocco (MA)"
+            "en": "Morocco (MA)",
+            "fr": "Maroc (MA)",
+            "de": "Marokko (MA)",
+            "es": "Marruecos (MA)"
           }
         },
         {
           "value": "MD",
           "label": {
-            "en": "Republic of Moldova (MD)"
+            "en": "Republic of Moldova (MD)",
+            "fr": "Moldavie (MD)",
+            "de": "Republik Moldau (MD)",
+            "es": "Moldavia (MD)"
           }
         },
         {
           "value": "ME",
           "label": {
-            "en": "Montenegro (ME)"
+            "en": "Montenegro (ME)",
+            "fr": "Monténégro (ME)",
+            "de": "Montenegro (ME)",
+            "es": "Montenegro (ME)"
           }
         },
         {
           "value": "MK",
           "label": {
-            "en": "Macedonia (MK)"
+            "en": "Macedonia (MK)",
+            "fr": "Macédoine du Nord (MK)",
+            "de": "Nordmazedonien (MK)",
+            "es": "Macedonia del Norte (MK)"
           }
         },
         {
           "value": "ML",
           "label": {
-            "en": "Mali (ML)"
+            "en": "Mali (ML)",
+            "fr": "Mali (ML)",
+            "de": "Mali (ML)",
+            "es": "Mali (ML)"
           }
         },
         {
           "value": "MM",
           "label": {
-            "en": "Myanmar (MM)"
+            "en": "Myanmar (MM)",
+            "fr": "Myanmar (Birmanie) (MM)",
+            "de": "Myanmar (MM)",
+            "es": "Myanmar (Birmania) (MM)"
           }
         },
         {
           "value": "MR",
           "label": {
-            "en": "Mauritania (MR)"
+            "en": "Mauritania (MR)",
+            "fr": "Mauritanie (MR)",
+            "de": "Mauretanien (MR)",
+            "es": "Mauritania (MR)"
           }
         },
         {
           "value": "MT",
           "label": {
-            "en": "Malta (MT)"
+            "en": "Malta (MT)",
+            "fr": "Malte (MT)",
+            "de": "Malta (MT)",
+            "es": "Malta (MT)"
           }
         },
         {
           "value": "MU",
           "label": {
-            "en": "Mauritius (MU)"
+            "en": "Mauritius (MU)",
+            "fr": "Maurice (MU)",
+            "de": "Mauritius (MU)",
+            "es": "Mauricio (MU)"
           }
         },
         {
           "value": "MW",
           "label": {
-            "en": "Malawi (MW)"
+            "en": "Malawi (MW)",
+            "fr": "Malawi (MW)",
+            "de": "Malawi (MW)",
+            "es": "Malaui (MW)"
           }
         },
         {
           "value": "MX",
           "label": {
-            "en": "Mexico (MX)"
+            "en": "Mexico (MX)",
+            "fr": "Mexique (MX)",
+            "de": "Mexiko (MX)",
+            "es": "México (MX)"
           }
         },
         {
           "value": "MY",
           "label": {
-            "en": "Malaysia (MY)"
+            "en": "Malaysia (MY)",
+            "fr": "Malaisie (MY)",
+            "de": "Malaysia (MY)",
+            "es": "Malasia (MY)"
           }
         },
         {
           "value": "NE",
           "label": {
-            "en": "Niger (NE)"
+            "en": "Niger (NE)",
+            "fr": "Niger (NE)",
+            "de": "Niger (NE)",
+            "es": "Níger (NE)"
           }
         },
         {
           "value": "NG",
           "label": {
-            "en": "Nigeria (NG)"
+            "en": "Nigeria (NG)",
+            "fr": "Nigeria (NG)",
+            "de": "Nigeria (NG)",
+            "es": "Nigeria (NG)"
           }
         },
         {
           "value": "NI",
           "label": {
-            "en": "Nicaragua (NI)"
+            "en": "Nicaragua (NI)",
+            "fr": "Nicaragua (NI)",
+            "de": "Nicaragua (NI)",
+            "es": "Nicaragua (NI)"
           }
         },
         {
           "value": "NL",
           "label": {
-            "en": "Netherlands (NL)"
+            "en": "Netherlands (NL)",
+            "fr": "Pays-Bas (NL)",
+            "de": "Niederlande (NL)",
+            "es": "Países Bajos (NL)"
           }
         },
         {
           "value": "NO",
           "label": {
-            "en": "Norway (NO)"
+            "en": "Norway (NO)",
+            "fr": "Norvège (NO)",
+            "de": "Norwegen (NO)",
+            "es": "Noruega (NO)"
           }
         },
         {
           "value": "NP",
           "label": {
-            "en": "Nepal (NP)"
+            "en": "Nepal (NP)",
+            "fr": "Népal (NP)",
+            "de": "Nepal (NP)",
+            "es": "Nepal (NP)"
           }
         },
         {
           "value": "NZ",
           "label": {
-            "en": "New Zealand (NZ)"
+            "en": "New Zealand (NZ)",
+            "fr": "Nouvelle-Zélande (NZ)",
+            "de": "Neuseeland (NZ)",
+            "es": "Nueva Zelanda (NZ)"
           }
         },
         {
           "value": "OM",
           "label": {
-            "en": "Oman (OM)"
+            "en": "Oman (OM)",
+            "fr": "Oman (OM)",
+            "de": "Oman (OM)",
+            "es": "Omán (OM)"
           }
         },
         {
           "value": "PA",
           "label": {
-            "en": "Panama (PA)"
+            "en": "Panama (PA)",
+            "fr": "Panama (PA)",
+            "de": "Panama (PA)",
+            "es": "Panamá (PA)"
           }
         },
         {
           "value": "PE",
           "label": {
-            "en": "Peru (PE)"
+            "en": "Peru (PE)",
+            "fr": "Pérou (PE)",
+            "de": "Peru (PE)",
+            "es": "Perú (PE)"
           }
         },
         {
           "value": "PH",
           "label": {
-            "en": "Philippines (PH)"
+            "en": "Philippines (PH)",
+            "fr": "Philippines (PH)",
+            "de": "Philippinen (PH)",
+            "es": "Filipinas (PH)"
           }
         },
         {
           "value": "PK",
           "label": {
-            "en": "Pakistan (PK)"
+            "en": "Pakistan (PK)",
+            "fr": "Pakistan (PK)",
+            "de": "Pakistan (PK)",
+            "es": "Pakistán (PK)"
           }
         },
         {
           "value": "PL",
           "label": {
-            "en": "Poland (PL)"
+            "en": "Poland (PL)",
+            "fr": "Pologne (PL)",
+            "de": "Polen (PL)",
+            "es": "Polonia (PL)"
           }
         },
         {
           "value": "PR",
           "label": {
-            "en": "Puerto Rico (PR)"
+            "en": "Puerto Rico (PR)",
+            "fr": "Porto Rico (PR)",
+            "de": "Puerto Rico (PR)",
+            "es": "Puerto Rico (PR)"
           }
         },
         {
           "value": "PS",
           "label": {
-            "en": "Occupied Palestinian Territory (PS)"
+            "en": "Occupied Palestinian Territory (PS)",
+            "fr": "Territoires palestiniens (PS)",
+            "de": "Palästinensische Autonomiegebiete (PS)",
+            "es": "Territorios Palestinos (PS)"
           }
         },
         {
           "value": "PT",
           "label": {
-            "en": "Portugal (PT)"
+            "en": "Portugal (PT)",
+            "fr": "Portugal (PT)",
+            "de": "Portugal (PT)",
+            "es": "Portugal (PT)"
           }
         },
         {
           "value": "PY",
           "label": {
-            "en": "Paraguay (PY)"
+            "en": "Paraguay (PY)",
+            "fr": "Paraguay (PY)",
+            "de": "Paraguay (PY)",
+            "es": "Paraguay (PY)"
           }
         },
         {
           "value": "QA",
           "label": {
-            "en": "Qatar (QA)"
+            "en": "Qatar (QA)",
+            "fr": "Qatar (QA)",
+            "de": "Katar (QA)",
+            "es": "Catar (QA)"
           }
         },
         {
           "value": "RO",
           "label": {
-            "en": "Romania (RO)"
+            "en": "Romania (RO)",
+            "fr": "Roumanie (RO)",
+            "de": "Rumänien (RO)",
+            "es": "Rumanía (RO)"
           }
         },
         {
           "value": "RS",
           "label": {
-            "en": "Serbia (RS)"
+            "en": "Serbia (RS)",
+            "fr": "Serbie (RS)",
+            "de": "Serbien (RS)",
+            "es": "Serbia (RS)"
           }
         },
         {
           "value": "RU",
           "label": {
-            "en": "Russian Federation (RU)"
+            "en": "Russian Federation (RU)",
+            "fr": "Russie (RU)",
+            "de": "Russland (RU)",
+            "es": "Rusia (RU)"
           }
         },
         {
           "value": "RW",
           "label": {
-            "en": "Rwanda (RW)"
+            "en": "Rwanda (RW)",
+            "fr": "Rwanda (RW)",
+            "de": "Ruanda (RW)",
+            "es": "Ruanda (RW)"
           }
         },
         {
           "value": "SA",
           "label": {
-            "en": "Saudi Arabia (SA)"
+            "en": "Saudi Arabia (SA)",
+            "fr": "Arabie saoudite (SA)",
+            "de": "Saudi-Arabien (SA)",
+            "es": "Arabia Saudí (SA)"
           }
         },
         {
           "value": "SD",
           "label": {
-            "en": "Sudan (SD)"
+            "en": "Sudan (SD)",
+            "fr": "Soudan (SD)",
+            "de": "Sudan (SD)",
+            "es": "Sudán (SD)"
           }
         },
         {
           "value": "SE",
           "label": {
-            "en": "Sweden (SE)"
+            "en": "Sweden (SE)",
+            "fr": "Suède (SE)",
+            "de": "Schweden (SE)",
+            "es": "Suecia (SE)"
           }
         },
         {
           "value": "SG",
           "label": {
-            "en": "Singapore (SG)"
+            "en": "Singapore (SG)",
+            "fr": "Singapour (SG)",
+            "de": "Singapur (SG)",
+            "es": "Singapur (SG)"
           }
         },
         {
           "value": "SI",
           "label": {
-            "en": "Slovenia (SI)"
+            "en": "Slovenia (SI)",
+            "fr": "Slovénie (SI)",
+            "de": "Slowenien (SI)",
+            "es": "Eslovenia (SI)"
           }
         },
         {
           "value": "SK",
           "label": {
-            "en": "Slovakia (SK)"
+            "en": "Slovakia (SK)",
+            "fr": "Slovaquie (SK)",
+            "de": "Slowakei (SK)",
+            "es": "Eslovaquia (SK)"
           }
         },
         {
           "value": "SL",
           "label": {
-            "en": "Sierra Leone (SL)"
+            "en": "Sierra Leone (SL)",
+            "fr": "Sierra Leone (SL)",
+            "de": "Sierra Leone (SL)",
+            "es": "Sierra Leona (SL)"
           }
         },
         {
           "value": "SN",
           "label": {
-            "en": "Senegal (SN)"
+            "en": "Senegal (SN)",
+            "fr": "Sénégal (SN)",
+            "de": "Senegal (SN)",
+            "es": "Senegal (SN)"
           }
         },
         {
           "value": "SO",
           "label": {
-            "en": "Somalia (SO)"
+            "en": "Somalia (SO)",
+            "fr": "Somalie (SO)",
+            "de": "Somalia (SO)",
+            "es": "Somalia (SO)"
           }
         },
         {
           "value": "SR",
           "label": {
-            "en": "Suriname (SR)"
+            "en": "Suriname (SR)",
+            "fr": "Suriname (SR)",
+            "de": "Suriname (SR)",
+            "es": "Surinam (SR)"
           }
         },
         {
           "value": "ST",
           "label": {
-            "en": "Sao Tome and Principe (ST)"
+            "en": "Sao Tome and Principe (ST)",
+            "fr": "Sao Tomé-et-Principe (ST)",
+            "de": "São Tomé und Príncipe (ST)",
+            "es": "Santo Tomé y Príncipe (ST)"
           }
         },
         {
           "value": "SV",
           "label": {
-            "en": "El Salvador (SV)"
+            "en": "El Salvador (SV)",
+            "fr": "Salvador (SV)",
+            "de": "El Salvador (SV)",
+            "es": "El Salvador (SV)"
           }
         },
         {
           "value": "SY",
           "label": {
-            "en": "Syrian Arab Republic (SY)"
+            "en": "Syrian Arab Republic (SY)",
+            "fr": "Syrie (SY)",
+            "de": "Syrien (SY)",
+            "es": "Siria (SY)"
           }
         },
         {
           "value": "TD",
           "label": {
-            "en": "Chad (TD)"
+            "en": "Chad (TD)",
+            "fr": "Tchad (TD)",
+            "de": "Tschad (TD)",
+            "es": "Chad (TD)"
           }
         },
         {
           "value": "TG",
           "label": {
-            "en": "Togo (TG)"
+            "en": "Togo (TG)",
+            "fr": "Togo (TG)",
+            "de": "Togo (TG)",
+            "es": "Togo (TG)"
           }
         },
         {
           "value": "TH",
           "label": {
-            "en": "Thailand (TH)"
+            "en": "Thailand (TH)",
+            "fr": "Thaïlande (TH)",
+            "de": "Thailand (TH)",
+            "es": "Tailandia (TH)"
           }
         },
         {
           "value": "TN",
           "label": {
-            "en": "Tunisia (TN)"
+            "en": "Tunisia (TN)",
+            "fr": "Tunisie (TN)",
+            "de": "Tunesien (TN)",
+            "es": "Túnez (TN)"
           }
         },
         {
           "value": "TR",
           "label": {
-            "en": "Turkey (TR)"
+            "en": "Turkey (TR)",
+            "fr": "Turquie (TR)",
+            "de": "Türkei (TR)",
+            "es": "Turquía (TR)"
           }
         },
         {
           "value": "TT",
           "label": {
-            "en": "Trinidad and Tobago (TT)"
+            "en": "Trinidad and Tobago (TT)",
+            "fr": "Trinité-et-Tobago (TT)",
+            "de": "Trinidad und Tobago (TT)",
+            "es": "Trinidad y Tobago (TT)"
           }
         },
         {
           "value": "TW",
           "label": {
-            "en": "Taiwan (TW)"
+            "en": "Taiwan (TW)",
+            "fr": "Taïwan (TW)",
+            "de": "Taiwan (TW)",
+            "es": "Taiwán (TW)"
           }
         },
         {
           "value": "TZ",
           "label": {
-            "en": "United Republic of Tanzania (TZ)"
+            "en": "United Republic of Tanzania (TZ)",
+            "fr": "Tanzanie (TZ)",
+            "de": "Tansania (TZ)",
+            "es": "Tanzania (TZ)"
           }
         },
         {
           "value": "UA",
           "label": {
-            "en": "Ukraine (UA)"
+            "en": "Ukraine (UA)",
+            "fr": "Ukraine (UA)",
+            "de": "Ukraine (UA)",
+            "es": "Ucrania (UA)"
           }
         },
         {
           "value": "UG",
           "label": {
-            "en": "Uganda (UG)"
+            "en": "Uganda (UG)",
+            "fr": "Ouganda (UG)",
+            "de": "Uganda (UG)",
+            "es": "Uganda (UG)"
           }
         },
         {
           "value": "US",
           "label": {
-            "en": "USA (US)"
+            "en": "USA (US)",
+            "fr": "États-Unis (US)",
+            "de": "Vereinigte Staaten (US)",
+            "es": "Estados Unidos (US)"
           }
         },
         {
           "value": "UY",
           "label": {
-            "en": "Uruguay (UY)"
+            "en": "Uruguay (UY)",
+            "fr": "Uruguay (UY)",
+            "de": "Uruguay (UY)",
+            "es": "Uruguay (UY)"
           }
         },
         {
           "value": "UZ",
           "label": {
-            "en": "Uzbekistan (UZ)"
+            "en": "Uzbekistan (UZ)",
+            "fr": "Ouzbékistan (UZ)",
+            "de": "Usbekistan (UZ)",
+            "es": "Uzbekistán (UZ)"
           }
         },
         {
           "value": "VC",
           "label": {
-            "en": "Saint Vincent and the Grenadines (VC)"
+            "en": "Saint Vincent and the Grenadines (VC)",
+            "fr": "Saint-Vincent-et-les Grenadines (VC)",
+            "de": "St. Vincent und die Grenadinen (VC)",
+            "es": "San Vicente y las Granadinas (VC)"
           }
         },
         {
           "value": "VE",
           "label": {
-            "en": "Venezuela (VE)"
+            "en": "Venezuela (VE)",
+            "fr": "Venezuela (VE)",
+            "de": "Venezuela (VE)",
+            "es": "Venezuela (VE)"
           }
         },
         {
           "value": "VN",
           "label": {
-            "en": "Vietnam (VN)"
+            "en": "Vietnam (VN)",
+            "fr": "Viêt Nam (VN)",
+            "de": "Vietnam (VN)",
+            "es": "Vietnam (VN)"
           }
         },
         {
           "value": "XK",
           "label": {
-            "en": "Kosovo (XK)"
+            "en": "Kosovo (XK)",
+            "fr": "Kosovo (XK)",
+            "de": "Kosovo (XK)",
+            "es": "Kosovo (XK)"
           }
         },
         {
           "value": "YE",
           "label": {
-            "en": "Yemen (YE)"
+            "en": "Yemen (YE)",
+            "fr": "Yémen (YE)",
+            "de": "Jemen (YE)",
+            "es": "Yemen (YE)"
           }
         },
         {
           "value": "ZA",
           "label": {
-            "en": "South Africa (ZA)"
+            "en": "South Africa (ZA)",
+            "fr": "Afrique du Sud (ZA)",
+            "de": "Südafrika (ZA)",
+            "es": "Sudáfrica (ZA)"
           }
         },
         {
           "value": "ZM",
           "label": {
-            "en": "Zambia (ZM)"
+            "en": "Zambia (ZM)",
+            "fr": "Zambie (ZM)",
+            "de": "Sambia (ZM)",
+            "es": "Zambia (ZM)"
           }
         }
       ]
