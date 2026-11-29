@@ -130,7 +130,11 @@ test('the country select offers exactly the countries the client can route', () 
   const offered = fieldNamed('country_code').options.map((o) => o.value);
   assert.deepEqual([...offered].sort(), SUPPORTED_COUNTRIES);
   for (const option of fieldNamed('country_code').options) {
-    assert.ok(option.label.en, `country ${option.value} needs an English label`);
+    // The code in brackets lets a user find the country LG lists, whatever
+    // the language of the name.
+    for (const label of Object.values(option.label)) {
+      assert.ok(label.endsWith(` (${option.value})`), `${label} must end with its code`);
+    }
     assert.doesNotThrow(() => getRegionFromCountry(option.value));
   }
 });
@@ -302,14 +306,7 @@ function multiLanguageTexts(value, path = '') {
 }
 
 test('every user-facing text speaks the four languages of Gladys', () => {
-  const countryLabels = new Set(fieldNamed('country_code').options.map((option) => option.label));
   for (const { path, text } of multiLanguageTexts(manifest)) {
-    // The country names stay in English only, as LG lists them: the core
-    // falls back to English for every reader.
-    if (countryLabels.has(text)) {
-      assert.deepEqual(Object.keys(text), ['en'], path);
-      continue;
-    }
     assert.deepEqual(Object.keys(text), LANGUAGES, `${path} must carry ${LANGUAGES.join(', ')}`);
     for (const lang of LANGUAGES) {
       assert.ok(text[lang].trim().length > 0, `${path}.${lang} must not be empty`);

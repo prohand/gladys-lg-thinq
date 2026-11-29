@@ -6,6 +6,9 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+- The country list of the configuration screen is now in French, German and
+  Spanish too (it was in English only).
+
 ## [2.5.3] - 2026-11-16
 
 - Maintenance release, no functional change.
