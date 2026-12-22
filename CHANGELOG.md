@@ -6,6 +6,10 @@ All notable changes to this integration are documented here. The format follows
 
 ## [Unreleased]
 
+## [2.5.5] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [2.5.4] - 2026-11-29
 
 - The country list of the configuration screen is now in French, German and
@@ -139,7 +143,8 @@ First public release.
 - Read an appliance the moment the user adds it
 - Actually schedule the refresh of the appliances
 
-[Unreleased]: https://github.com/prohand/gladys-lg-thinq/compare/v2.5.4...HEAD
+[Unreleased]: https://github.com/prohand/gladys-lg-thinq/compare/v2.5.5...HEAD
+[2.5.5]: https://github.com/prohand/gladys-lg-thinq/compare/v2.5.4...v2.5.5
 [2.5.4]: https://github.com/prohand/gladys-lg-thinq/compare/v2.5.3...v2.5.4
 [2.5.3]: https://github.com/prohand/gladys-lg-thinq/compare/v2.5.2...v2.5.3
 [2.5.2]: https://github.com/prohand/gladys-lg-thinq/compare/v2.5.1...v2.5.2
